@@ -1,0 +1,387 @@
+{
+  "generated": true,
+  "skipReason": null,
+  "toolCount": 7,
+  "tools": [
+    {
+      "name": "create_contact",
+      "description": "Sends a customer contact message.",
+      "executable": true,
+      "method": "POST",
+      "endpoint": "/api/contact",
+      "inputs": {
+        "email": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "subject": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        }
+      },
+      "routing": [
+        {
+          "via": "http",
+          "target": "/api/contact",
+          "method": "POST",
+          "operation": "create_contact",
+          "executable": true,
+          "source": "runtime_binding"
+        },
+        {
+          "via": "openapi",
+          "target": "/api/contact",
+          "method": "POST",
+          "operation": "create_contact",
+          "executable": true,
+          "source": "openapi_operation"
+        },
+        {
+          "via": "mcp",
+          "target": "create_contact",
+          "operation": "create_contact",
+          "executable": true,
+          "source": "mcp_tool",
+          "reason": "Generated MCP tool proxies to the evidence-backed HTTP runtime binding."
+        },
+        {
+          "via": "a2a",
+          "target": "create_contact",
+          "operation": "create_contact",
+          "executable": true,
+          "source": "a2a_skill",
+          "reason": "A2A skill maps to the same reviewed action ID."
+        }
+      ]
+    },
+    {
+      "name": "get_menu",
+      "description": "Fetches the restaurant menu from the backend.",
+      "executable": true,
+      "method": "GET",
+      "endpoint": "/api/getMenu",
+      "inputs": {},
+      "routing": [
+        {
+          "via": "http",
+          "target": "/api/getMenu",
+          "method": "GET",
+          "operation": "get_menu",
+          "executable": true,
+          "source": "runtime_binding"
+        },
+        {
+          "via": "openapi",
+          "target": "/api/getMenu",
+          "method": "GET",
+          "operation": "get_menu",
+          "executable": true,
+          "source": "openapi_operation"
+        },
+        {
+          "via": "mcp",
+          "target": "get_menu",
+          "operation": "get_menu",
+          "executable": true,
+          "source": "mcp_tool",
+          "reason": "Generated MCP tool proxies to the evidence-backed HTTP runtime binding."
+        },
+        {
+          "via": "a2a",
+          "target": "get_menu",
+          "operation": "get_menu",
+          "executable": true,
+          "source": "a2a_skill",
+          "reason": "A2A skill maps to the same reviewed action ID."
+        }
+      ]
+    },
+    {
+      "name": "create_order",
+      "description": "Creates a customer order.",
+      "executable": true,
+      "method": "POST",
+      "endpoint": "/api/order",
+      "inputs": {
+        "items": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "customerName": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "orderType": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "deliveryAddress": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        }
+      },
+      "routing": [
+        {
+          "via": "http",
+          "target": "/api/order",
+          "method": "POST",
+          "operation": "create_order",
+          "executable": true,
+          "source": "runtime_binding"
+        },
+        {
+          "via": "openapi",
+          "target": "/api/order",
+          "method": "POST",
+          "operation": "create_order",
+          "executable": true,
+          "source": "openapi_operation"
+        },
+        {
+          "via": "mcp",
+          "target": "create_order",
+          "operation": "create_order",
+          "executable": true,
+          "source": "mcp_tool",
+          "reason": "Generated MCP tool proxies to the evidence-backed HTTP runtime binding."
+        },
+        {
+          "via": "a2a",
+          "target": "create_order",
+          "operation": "create_order",
+          "executable": true,
+          "source": "a2a_skill",
+          "reason": "A2A skill maps to the same reviewed action ID."
+        }
+      ]
+    },
+    {
+      "name": "create_order_pizza",
+      "description": "Creates a customer order.",
+      "executable": true,
+      "method": "POST",
+      "endpoint": "/api/orderPizza",
+      "inputs": {
+        "items": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "customerName": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "orderType": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "deliveryAddress": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        }
+      },
+      "routing": [
+        {
+          "via": "http",
+          "target": "/api/orderPizza",
+          "method": "POST",
+          "operation": "create_order_pizza",
+          "executable": true,
+          "source": "runtime_binding"
+        },
+        {
+          "via": "openapi",
+          "target": "/api/orderPizza",
+          "method": "POST",
+          "operation": "create_order_pizza",
+          "executable": true,
+          "source": "openapi_operation"
+        },
+        {
+          "via": "mcp",
+          "target": "create_order_pizza",
+          "operation": "create_order_pizza",
+          "executable": true,
+          "source": "mcp_tool",
+          "reason": "Generated MCP tool proxies to the evidence-backed HTTP runtime binding."
+        },
+        {
+          "via": "a2a",
+          "target": "create_order_pizza",
+          "operation": "create_order_pizza",
+          "executable": true,
+          "source": "a2a_skill",
+          "reason": "A2A skill maps to the same reviewed action ID."
+        }
+      ]
+    },
+    {
+      "name": "get_order_pizza",
+      "description": "Fetches order records from the backend.",
+      "executable": true,
+      "method": "GET",
+      "endpoint": "/api/orderPizza",
+      "inputs": {},
+      "routing": [
+        {
+          "via": "http",
+          "target": "/api/orderPizza",
+          "method": "GET",
+          "operation": "get_order_pizza",
+          "executable": true,
+          "source": "runtime_binding"
+        },
+        {
+          "via": "openapi",
+          "target": "/api/orderPizza",
+          "method": "GET",
+          "operation": "get_order_pizza",
+          "executable": true,
+          "source": "openapi_operation"
+        },
+        {
+          "via": "mcp",
+          "target": "get_order_pizza",
+          "operation": "get_order_pizza",
+          "executable": true,
+          "source": "mcp_tool",
+          "reason": "Generated MCP tool proxies to the evidence-backed HTTP runtime binding."
+        },
+        {
+          "via": "a2a",
+          "target": "get_order_pizza",
+          "operation": "get_order_pizza",
+          "executable": true,
+          "source": "a2a_skill",
+          "reason": "A2A skill maps to the same reviewed action ID."
+        }
+      ]
+    },
+    {
+      "name": "create_reservations",
+      "description": "Creates a customer reservation.",
+      "executable": true,
+      "method": "POST",
+      "endpoint": "/api/reservations",
+      "inputs": {
+        "guests": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "time": {
+          "type": "ISO8601",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "date": {
+          "type": "ISO8601",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        },
+        "email": {
+          "type": "string",
+          "required": false,
+          "description": "Observed request body field"
+        }
+      },
+      "routing": [
+        {
+          "via": "http",
+          "target": "/api/reservations",
+          "method": "POST",
+          "operation": "create_reservations",
+          "executable": true,
+          "source": "runtime_binding"
+        },
+        {
+          "via": "openapi",
+          "target": "/api/reservations",
+          "method": "POST",
+          "operation": "create_reservations",
+          "executable": true,
+          "source": "openapi_operation"
+        },
+        {
+          "via": "mcp",
+          "target": "create_reservations",
+          "operation": "create_reservations",
+          "executable": true,
+          "source": "mcp_tool",
+          "reason": "Generated MCP tool proxies to the evidence-backed HTTP runtime binding."
+        },
+        {
+          "via": "a2a",
+          "target": "create_reservations",
+          "operation": "create_reservations",
+          "executable": true,
+          "source": "a2a_skill",
+          "reason": "A2A skill maps to the same reviewed action ID."
+        }
+      ]
+    },
+    {
+      "name": "get_reservations",
+      "description": "Fetches reservation records from the backend.",
+      "executable": true,
+      "method": "GET",
+      "endpoint": "/api/reservations",
+      "inputs": {},
+      "routing": [
+        {
+          "via": "http",
+          "target": "/api/reservations",
+          "method": "GET",
+          "operation": "get_reservations",
+          "executable": true,
+          "source": "runtime_binding"
+        },
+        {
+          "via": "openapi",
+          "target": "/api/reservations",
+          "method": "GET",
+          "operation": "get_reservations",
+          "executable": true,
+          "source": "openapi_operation"
+        },
+        {
+          "via": "mcp",
+          "target": "get_reservations",
+          "operation": "get_reservations",
+          "executable": true,
+          "source": "mcp_tool",
+          "reason": "Generated MCP tool proxies to the evidence-backed HTTP runtime binding."
+        },
+        {
+          "via": "a2a",
+          "target": "get_reservations",
+          "operation": "get_reservations",
+          "executable": true,
+          "source": "a2a_skill",
+          "reason": "A2A skill maps to the same reviewed action ID."
+        }
+      ]
+    }
+  ],
+  "framework": "@modelcontextprotocol/sdk streamable-http",
+  "deployTarget": "self_hosted"
+}

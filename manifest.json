@@ -1,0 +1,21 @@
+{
+  "generated": true,
+  "business": "Napoli Pizzeria",
+  "spec_id": "pizza-test-app-jade.vercel.app",
+  "protocol": "mcp",
+  "action_ids": [
+    "create_contact",
+    "get_menu",
+    "create_order",
+    "create_order_pizza",
+    "get_order_pizza",
+    "create_reservations",
+    "get_reservations"
+  ],
+  "todo_count": 2,
+  "notes": [
+    "CUSTOMER_API_BASE_URL is optional; generated server falls back to the scanned website/API root URL.",
+    "TODO: supply customer auth credentials if protected actions are enabled.",
+    "TODO: review mutation/human-confirmation actions before production use."
+  ]
+}
